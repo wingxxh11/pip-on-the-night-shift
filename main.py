@@ -52,6 +52,7 @@ def main():
                 if not chunk:
                     break
                 out.write(chunk)
+        os.chmod(tmp, 0o644)
         os.replace(tmp, dest)
     except BaseException:
         try:
